@@ -1,0 +1,14 @@
+[project]
+name = "jobpilot-ai-backend"
+version = "0.1.0"
+description = "Backend API for JobPilot AI, a personal autonomous job discovery and application assistant."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-v --strict-markers --tb=short"
+filterwarnings = [
+    "error::DeprecationWarning:app.*",
+]
